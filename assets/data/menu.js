@@ -36,7 +36,8 @@ window.MENU={
      "d": "Pané maison, bien doré.",
      "p": 8,
      "tag": "",
-     "e": "🍗"
+     "e": "🍗",
+     "img": "assets/images/poulet-braise-frit.JPG"
     },
     {
      "n": "Brochettes de poulet (5)",
