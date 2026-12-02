@@ -40,7 +40,7 @@ function info(){var o=OPS[op],nm=String(PAY.nom||"").replace(/[<>&"]/g,"");
   $("opsteps").innerHTML='<ol><li>Ouvrez '+o.n+' sur votre téléphone.</li><li>Envoyez <b>'+$("stot").textContent+'</b> (ou l’équivalent en FC) au numéro <b>'+num(op)+'</b>'+(nm?' ('+nm+')':'')+' <button class="cp" id="cp" type="button">Copier le numéro</button></li><li>Confirmez avec votre code secret, sur l’écran de '+o.n+'.</li><li>Recopiez ci-dessous la référence reçue par SMS.</li></ol>';
   $("refbox").hidden=false}
 function pays(){var h="";
-  for(var k in OPS)h+='<button class="pay '+OPS[k].c+(op==k?" sel":"")+'" data-op="'+k+'" type="button" aria-label="'+OPS[k].n+'">'+OPS[k].g+'<img src="assets/images/pay/'+OPS[k].f+'.png" alt="" onerror="this.remove()"></button>';
+  for(var k in OPS)h+='<button class="pay '+OPS[k].c+(op==k?" sel":"")+'" data-op="'+k+'" type="button" aria-label="'+OPS[k].n+'">'+OPS[k].g+'<img src="assets/images/pay/'+OPS[k].f+'.png" data-f="'+OPS[k].f+'" data-i="0" alt="" onerror="nx(this)"></button>';
   $("ops").innerHTML=h}
 function mark(){Array.prototype.forEach.call(document.querySelectorAll(".pc"),function(b){b.className="pc"+(pay=="cash"?" sel":"")})}
 function stepTo(k){$("st1").hidden=k!=1;$("st2").hidden=k!=2;if(k==2){pays();if(op)info()}upd()}
