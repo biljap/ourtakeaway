@@ -1,6 +1,7 @@
 // MENU BIG CHICKEN — généré par admin.html
 window.MENU={
  "wa": "243973610201",
+ "pay": {"nom": "Big Chicken", "airtel": "0973610201", "mpesa": "0833079583", "orange": "0899829244"},
  "cats": [
   {
    "n": "Poulet",
