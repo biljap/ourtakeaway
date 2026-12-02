@@ -1,1 +1,0 @@
-Placez ici les photos des plats (ex. poulet-braise.jpg), puis renseignez le champ Photo dans admin.html (assets/images/poulet-braise.jpg) ou ajoutez img:"assets/images/poulet-braise.jpg" au plat dans assets/data/menu.js.
