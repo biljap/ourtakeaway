@@ -1,6 +1,6 @@
 // MENU BIG CHICKEN — généré par admin.html
 window.MENU={
- "wa": "243973610201",
+ "wa": "243000000000",
  "cats": [
   {
    "n": "Poulet",
@@ -235,9 +235,17 @@ window.MENU={
   },
   {
    "n": "Poisson",
-   "t": "Une bonne recette, cuisine améliorée à votre service",
+   "t": "Une recette délicieuse.",
    "h": 40,
-   "i": []
+   "i": [
+    {
+     "n": "Poisson grillé",
+     "d": "Simple et prêt",
+     "p": 5,
+     "tag": "hot",
+     "e": "🍽️"
+    }
+   ]
   }
  ]
 };
