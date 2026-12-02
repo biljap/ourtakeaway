@@ -38,6 +38,7 @@
 <div class="shade" id="shade"><div class="sheet">
 <button class="close" id="close" aria-label="Fermer">×</button>
 <h2>Ma commande</h2>
+<div id="st1">
 <div id="lines"></div>
 <label for="mode">Mode</label>
 <select id="mode"><option value="dine">Sur place</option><option value="take">À emporter</option><option value="deliv">Livraison</option></select>
@@ -49,7 +50,25 @@
 <textarea id="note" rows="2" placeholder="Ex. : sans piment, bien cuit…"></textarea>
 <div class="total"><span>Total</span><span id="stot"></span></div>
 <p class="small">Montant indicatif, confirmé par le restaurant sur WhatsApp.</p>
+<button class="next" id="next">Continuer vers le paiement</button>
+</div>
+<div id="st2" hidden>
+<button class="back" id="back">← Retour à ma commande</button>
+<h3 class="pt">Comment souhaitez-vous payer ?</h3>
+<div class="pchoice"><button class="pc" data-p="cash">💵 À la caisse</button><button class="pc" data-p="mm" id="pmm">📱 Mobile money</button></div>
+<div id="mmbox" hidden>
+<label>Choisissez votre mobile money</label>
+<div class="pays pick" id="ops"></div>
+<div id="opinfo" hidden>
+<div id="opsteps"></div>
+<label for="ref">Référence de la transaction (reçue par SMS)</label>
+<input id="ref" type="text" autocomplete="off" placeholder="Ex. : MP241202.1234.A56789">
+<p class="warn">🔒 Saisissez votre code secret uniquement sur l’écran de votre opérateur, jamais dans cette page.</p>
+</div>
+</div>
+<div class="total"><span>Total</span><span id="stot2"></span></div>
 <a class="send off" id="send" target="_blank" rel="noopener">Envoyer ma commande sur WhatsApp</a>
+</div>
 </div></div>
 <script src="assets/data/menu.js"></script>
 <script src="assets/js/app.js"></script>
