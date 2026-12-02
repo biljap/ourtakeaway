@@ -6,7 +6,7 @@ function ctl(id){var q=cart[id]||0;
 function show(k){cur=k;var s=M[k],h='<section><h2 class="sec">'+s.n+'</h2><p class="note">'+s.t+'</p><div class="grid">';
   s.i.forEach(function(x,j){var id=k+"-"+j,
     t=x.tag=="best"?'<span class="tag t-best">Best-seller</span>':x.tag=="hot"?'<span class="tag t-hot">Piquant</span>':"";
-    h+='<div class="card"><div class="pic">'+(x.img?'<img src="'+x.img+'" alt="">':x.e)+t+'</div><div class="cbody"><h3>'+x.n+'</h3><p>'+(x.d||"")+'</p><div class="price">'+fmt(x.p)+'</div><div class="ctl" id="c'+id+'">'+ctl(id)+'</div></div></div>'});
+    h+='<div class="card"><div class="pic">'+x.e+(x.img?'<img src="'+x.img+'" alt="" loading="lazy" onerror="this.remove()">':"")+t+'</div><div class="cbody"><h3>'+x.n+'</h3><p>'+(x.d||"")+'</p><div class="price">'+fmt(x.p)+'</div><div class="ctl" id="c'+id+'">'+ctl(id)+'</div></div></div>'});
   $("list").innerHTML=h+'</div></section>';
   Array.prototype.forEach.call($("tabs").children,function(b,j){b.className=j==k?"on":""});
   var y=$("list").getBoundingClientRect().top+window.pageYOffset-64;if(window.pageYOffset>y)window.scrollTo(0,y)}
