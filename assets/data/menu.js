@@ -1,6 +1,6 @@
 // MENU BIG CHICKEN — généré par admin.html
 window.MENU={
- "wa": "243000000000",
+ "wa": "243973610201",
  "cats": [
   {
    "n": "Poulet",
