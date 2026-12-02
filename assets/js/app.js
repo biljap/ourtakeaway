@@ -1,4 +1,5 @@
 var WA=MENU.wa,M=MENU.cats,PAY=MENU.pay||{};
+alert(WA);
 var OPS={airtel:{n:"Airtel Money",c:"air",g:"a",f:"airtel"},mpesa:{n:"M-Pesa",c:"mp",g:"M",f:"mpesa"},orange:{n:"Orange Money",c:"or",g:"o",f:"orange"}};
 var pay="",op="";
 var cart={},cur=0,$=function(i){return document.getElementById(i)};
