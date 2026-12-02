@@ -13,7 +13,7 @@ window.MENU={
      "p": 9,
      "tag": "best",
      "e": "🍗",
-     "img": "assets/images/poulet-braise-entier.WEBM"
+     "img": "assets/images/poulet-braise-entier.WEBP"
     },
     {
      "n": "Poulet braisé (entier)",
