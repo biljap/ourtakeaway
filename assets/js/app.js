@@ -31,7 +31,7 @@ function upd(){var n=0,t=0,h="";
   if(pt)txt+="\nPaiement : "+pt;
   $("stot2").textContent=fmt(t);
   if(op&&!$("st2").hidden)info();
-  var s=$("send");s.href="whatsapp://send?phone=/"+WA+"?text="+encodeURIComponent(txt);s.className="send"+(n&&ok?"":" off");
+  var s=$("send");s.href="whatsapp://send?phone="+WA+"?text="+encodeURIComponent(txt);s.className="send"+(n&&ok?"":" off");
   $("next").className="next"+(n?"":" off");
 }
 function num(k){return String(PAY[k]||"").replace(/[^0-9+ ]/g,"")}
