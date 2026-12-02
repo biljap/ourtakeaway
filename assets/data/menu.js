@@ -53,7 +53,7 @@ window.MENU={
      "p": 7,
      "tag": "hot",
      "e": "🌶️",
-     "img": "assets/images/aile-pili-pili.JPG"
+     "img": "assets/images/aile-pili-pili.WEBP"
     }
    ]
   },
