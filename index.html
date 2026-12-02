@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Big Chicken – Menu &amp; commande</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Yellowtail&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="hero">
+<svg class="splash" viewBox="0 0 100 260" preserveAspectRatio="none" aria-hidden="true"><path fill="#f5a800" d="M44 0H100V260H62c-2-14-10-18-6-30 3-10-6-12-4-26 3-16-14-20-8-40 5-17-10-24-4-44 5-15-6-26 4-62z"/><path fill="#f5a800" d="M60 240c3 8 0 16 4 20h-8c-2-8 0-14 4-20zM76 244c2 6 0 12 3 16h-7c-1-6 0-11 4-16z"/></svg>
+<svg class="chick" viewBox="0 0 130 130" aria-hidden="true" fill="none" stroke="#14100a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M25 70c0-26 18-42 40-42s40 16 40 42c0 20-16 32-40 32S25 90 25 70z"/><path d="M42 64c8-14 38-14 46 0M30 88L12 104M100 88L118 104M28 62c-10-2-14 8-8 14M102 62c10-2 14 8 8 14"/><circle cx="9" cy="108" r="5"/><circle cx="16" cy="111" r="4"/><circle cx="121" cy="108" r="5"/><circle cx="114" cy="111" r="4"/><path d="M6 118h118M20 125h90M50 16c-6 6 6 10 0 18M66 12c-6 6 6 10 0 18M82 16c-6 6 6 10 0 18"/></svg>
+<h1>Big Chicken</h1>
+<div class="menu">Menu</div>
+<p class="sub">Le poulet braisé de Lubumbashi</p>
+<div class="chips"><span>📍 Bd Kasavubu</span><span>🕙 10h – 22h</span><span>🛵 Livraison</span></div>
+</header>
+<nav id="tabs"></nav>
+<main id="list"></main>
+<footer>
+<div class="pays">
+<span class="pay air" role="img" aria-label="Airtel Money"><b>airtel</b><small>money</small></span>
+<span class="pay mp" role="img" aria-label="M-Pesa"><b><i>M</i>-PESA</b></span>
+<span class="pay or" role="img" aria-label="Orange Money"><b>orange</b><small>money</small></span>
+</div>
+<p>Prix en dollars US · Paiement cash</p>
+</footer>
+<div class="bar" id="bar"><button id="open"><span id="cnt"></span><span>Voir ma commande · <span id="btot"></span></span></button></div>
+<div class="shade" id="shade"><div class="sheet">
+<button class="close" id="close" aria-label="Fermer">×</button>
+<h2>Ma commande</h2>
+<div id="lines"></div>
+<label for="mode">Mode</label>
+<select id="mode"><option value="dine">Sur place</option><option value="take">À emporter</option><option value="deliv">Livraison</option></select>
+<label for="where" id="wl">Numéro de table</label>
+<input id="where" type="text" autocomplete="off">
+<label for="name">Votre nom</label>
+<input id="name" type="text" autocomplete="name">
+<label for="note">Remarque (facultatif)</label>
+<textarea id="note" rows="2" placeholder="Ex. : sans piment, bien cuit…"></textarea>
+<div class="total"><span>Total</span><span id="stot"></span></div>
+<p class="small">Montant indicatif, confirmé par le restaurant sur WhatsApp.</p>
+<a class="send off" id="send" target="_blank" rel="noopener">Envoyer ma commande sur WhatsApp</a>
+</div></div>
+<script src="assets/data/menu.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

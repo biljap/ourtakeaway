@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Big Chicken – Gestion du menu</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Yellowtail&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/admin.css">
+</head>
+<body>
+<header class="hero"><h1>Gestion du menu</h1><p class="sub">Big Chicken</p></header>
+<main>
+<section class="panel"><h2>Ajouter un plat</h2><p class="small">Il apparaît dans la catégorie choisie.</p>
+<label for="cat">Catégorie</label><select id="cat"></select>
+<label for="n">Nom du plat</label><input id="n" type="text">
+<label for="d">Description</label><input id="d" type="text">
+<div class="g"><div><label for="p">Prix ($)</label><input id="p" type="text" inputmode="decimal"></div>
+<div><label for="tag">Étiquette</label><select id="tag"><option value="">Aucune</option><option value="best">Best-seller</option><option value="hot">Piquant</option></select></div></div>
+<div class="g"><div><label for="e">Emoji</label><input id="e" type="text" placeholder="🍗"></div>
+<div><label for="img">Photo (facultatif)</label><input id="img" type="text" placeholder="assets/images/poulet.jpg"></div></div>
+<button class="btn" id="addItem">Ajouter le plat</button><p id="msg"></p></section>
+<section class="panel"><h2>Nouvelle catégorie</h2>
+<label for="cn">Nom</label><input id="cn" type="text"><label for="ct">Phrase d’accroche</label><input id="ct" type="text">
+<button class="btn" id="addCat">Ajouter la catégorie</button></section>
+<section class="panel"><h2>Numéro WhatsApp</h2><p class="small">Format international, sans + (ex. 243970000000).</p><input id="wa" type="text" inputmode="numeric"></section>
+<section class="panel"><h2>Plats actuels</h2><div id="list"></div></section>
+<section class="panel"><h2>Enregistrer</h2><p class="small">Téléchargez menu.js puis remplacez le fichier assets/data/menu.js sur GitHub.</p>
+<button class="btn alt" id="dl">Télécharger menu.js</button></section>
+</main>
+<script src="assets/data/menu.js"></script>
+<script src="assets/js/admin.js"></script>
+</body>
+</html>
