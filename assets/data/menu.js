@@ -251,7 +251,7 @@ window.MENU={
      "p": 10,
      "tag": "hot",
      "e": "🍽️",
-     "img": "assets/images/poisson-gr.jpg"
+     "img": "assets/images/poisson-gr.JPG"
     }
    ]
   }
