@@ -12,21 +12,24 @@ window.MENU={
      "d": "Mariné au citron et à l’ail, sauce pili-pili maison.",
      "p": 9,
      "tag": "best",
-     "e": "🍗"
+     "e": "🍗",
+     "img": "assets/images/poulet-braise-demi.JPG"
     },
     {
      "n": "Poulet braisé (entier)",
      "d": "Pour partager en famille ou entre amis.",
      "p": 17,
      "tag": "",
-     "e": "🔥"
+     "e": "🔥",
+     "img": "assets/images/poulet-braise-entier.JPG"
     },
     {
      "n": "Poulet à la moambe",
      "d": "Sauce onctueuse de noix de palme, avec riz ou chikwangue.",
      "p": 12,
      "tag": "",
-     "e": "🥘"
+     "e": "🥘",
+     "img": "assets/images/poulet-moambe.JPG"
     },
     {
      "n": "Poulet frit croustillant (4 p.)",
