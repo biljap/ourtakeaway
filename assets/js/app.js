@@ -1,5 +1,5 @@
 var WA=MENU.wa,M=MENU.cats,PAY=MENU.pay||{};
-var OPS={airtel:{n:"Airtel Money",c:"air",h:"<b>airtel</b><small>money</small>"},mpesa:{n:"M-Pesa",c:"mp",h:"<b><i>M</i>-PESA</b>"},orange:{n:"Orange Money",c:"or",h:"<b>orange</b><small>money</small>"}};
+var OPS={airtel:{n:"Airtel Money",c:"air",g:"a",f:"airtel"},mpesa:{n:"M-Pesa",c:"mp",g:"M",f:"mpesa"},orange:{n:"Orange Money",c:"or",g:"o",f:"orange"}};
 var pay="",op="";
 var cart={},cur=0,$=function(i){return document.getElementById(i)};
 function fmt(p){return (p%1?p.toFixed(2).replace(".",","):p)+" $"}
@@ -27,7 +27,7 @@ function upd(){var n=0,t=0,h="";
   txt+="\nTotal : "+fmt(t)+"\nMode : "+(m=="dine"?"Sur place":m=="take"?"À emporter":"Livraison")+(w?"\n"+ph+" : "+w:"")+(nm?"\nNom : "+nm:"")+(nt?"\nRemarque : "+nt:"");
   var rf=$("ref").value.trim(),ok=false,pt="";
   if(pay=="cash"){ok=true;pt="à la caisse"}
-  else if(pay=="mm"&&op){pt="mobile money ("+OPS[op].n+") — "+fmt(t)+" envoyés au "+num(op)+(rf?" — Réf. "+rf+" (à vérifier)":"");ok=!!rf}
+  else if(pay=="mm"&&op){pt="mobile money ("+OPS[op].n+") — "+fmt(t)+" envoyés au "+num(op)+(rf?" — Réf. "+rf+" (à vérifier)":"");ok=!!rf&&!!num(op)}
   if(pt)txt+="\nPaiement : "+pt;
   $("stot2").textContent=fmt(t);
   if(op&&!$("st2").hidden)info();
@@ -36,18 +36,19 @@ function upd(){var n=0,t=0,h="";
 }
 function num(k){return String(PAY[k]||"").replace(/[^0-9+ ]/g,"")}
 function info(){var o=OPS[op],nm=String(PAY.nom||"").replace(/[<>&"]/g,"");
-  $("opsteps").innerHTML='<ol><li>Ouvrez '+o.n+' sur votre téléphone.</li><li>Envoyez <b>'+$("stot").textContent+'</b> (ou l’équivalent en FC) au numéro <b>'+num(op)+'</b>'+(nm?' ('+nm+')':'')+' <button class="cp" id="cp" type="button">Copier</button></li><li>Confirmez avec votre code secret, sur l’écran de '+o.n+'.</li><li>Recopiez ci-dessous la référence reçue par SMS.</li></ol>';
-  $("opinfo").hidden=false}
-function pays(){var h="",any=false;
-  for(var k in OPS)if(num(k)){any=true;h+='<button class="pay '+OPS[k].c+(op==k?" sel":"")+'" data-op="'+k+'" type="button" aria-label="'+OPS[k].n+'">'+OPS[k].h+'</button>'}
-  $("ops").innerHTML=h;$("pmm").disabled=!any;$("pmm").textContent=any?"📱 Mobile money":"📱 Mobile money (bientôt)"}
+  if(!num(op)){$("opsteps").innerHTML='<p class="warn">Le restaurant n’a pas encore enregistré son numéro '+o.n+'. Choisissez un autre mobile money ou payez à la caisse.</p>';$("refbox").hidden=true;return}
+  $("opsteps").innerHTML='<ol><li>Ouvrez '+o.n+' sur votre téléphone.</li><li>Envoyez <b>'+$("stot").textContent+'</b> (ou l’équivalent en FC) au numéro <b>'+num(op)+'</b>'+(nm?' ('+nm+')':'')+' <button class="cp" id="cp" type="button">Copier le numéro</button></li><li>Confirmez avec votre code secret, sur l’écran de '+o.n+'.</li><li>Recopiez ci-dessous la référence reçue par SMS.</li></ol>';
+  $("refbox").hidden=false}
+function pays(){var h="";
+  for(var k in OPS)h+='<button class="pay '+OPS[k].c+(op==k?" sel":"")+'" data-op="'+k+'" type="button" aria-label="'+OPS[k].n+'">'+OPS[k].g+'<img src="assets/images/pay/'+OPS[k].f+'.png" alt="" onerror="this.remove()"></button>';
+  $("ops").innerHTML=h}
+function mark(){Array.prototype.forEach.call(document.querySelectorAll(".pc"),function(b){b.className="pc"+(pay=="cash"?" sel":"")})}
 function stepTo(k){$("st1").hidden=k!=1;$("st2").hidden=k!=2;if(k==2){pays();if(op)info()}upd()}
-function setPay(p){pay=p;Array.prototype.forEach.call(document.querySelectorAll(".pc"),function(b){b.className="pc"+(b.dataset.p==p?" sel":"")});$("mmbox").hidden=p!="mm";upd()}
 $("next").onclick=function(){stepTo(2)};
 $("back").onclick=function(){stepTo(1)};
 $("st2").addEventListener("click",function(e){
-  var p=e.target.closest("[data-p]");if(p&&!p.disabled){setPay(p.dataset.p);return}
-  var o=e.target.closest("[data-op]");if(o){op=o.dataset.op;pays();info();upd();return}
+  var p=e.target.closest("[data-p]");if(p){pay="cash";op="";mark();$("mmbox").hidden=true;pays();upd();return}
+  var o=e.target.closest("[data-op]");if(o){op=o.dataset.op;pay="mm";mark();$("mmbox").hidden=false;pays();info();upd();return}
   if(e.target.id=="cp"){try{navigator.clipboard.writeText(num(op))}catch(x){}e.target.textContent="Copié ✓"}});
 $("ref").addEventListener("input",upd);
 function bump(id,d){var q=(cart[id]||0)+d;if(q<=0)delete cart[id];else cart[id]=q;
