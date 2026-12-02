@@ -44,14 +44,16 @@ window.MENU={
      "d": "Marinade épicée, grillées minute.",
      "p": 6,
      "tag": "hot",
-     "e": "🍢"
+     "e": "🍢",
+     "img": "assets/images/bronchette-poulet.JPG"
     },
     {
      "n": "Ailes pili-pili (8)",
      "d": "Piquantes, à ne pas sous-estimer !",
      "p": 7,
      "tag": "hot",
-     "e": "🌶️"
+     "e": "🌶️",
+     "img": "assets/images/aile-pili-pili.JPG"
     }
    ]
   },
