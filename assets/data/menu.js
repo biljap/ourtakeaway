@@ -228,14 +228,16 @@ window.MENU={
      "d": "Chaud, avec une touche de cannelle.",
      "p": 3,
      "tag": "",
-     "e": "🍌"
+     "e": "🍌",
+     "img": "assets/images/banane.JPG"
     },
     {
      "n": "Salade de fruits",
      "d": "Mangue, ananas et papaye du jour.",
      "p": 3,
      "tag": "",
-     "e": "🍍"
+     "e": "🍍",
+     "img": "assets/images/salade.JPG"
     }
    ]
   },
