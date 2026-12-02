@@ -21,7 +21,7 @@ window.MENU={
      "p": 17,
      "tag": "",
      "e": "🔥",
-     "img": "assets/images/poulet-braise-entier.JPG"
+     "img": "assets/images/poulet-braise-entier.WEBP"
     },
     {
      "n": "Poulet à la moambe",
