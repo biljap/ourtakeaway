@@ -33,4 +33,7 @@ $("list").onclick=function(e){var b=e.target.closest("button");if(!b)return;var 
 $("wa").oninput=function(){D.wa=this.value.replace(/\D/g,"")};
 $("dl").onclick=function(){var t="// MENU BIG CHICKEN — généré par admin.html\nwindow.MENU="+JSON.stringify(D,null,1)+";\n";
   var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([t],{type:"text/javascript"}));a.download="menu.js";a.click()};
+D.pay=D.pay||{nom:"",airtel:"",mpesa:"",orange:""};
+[["pn","nom"],["pa","airtel"],["pm","mpesa"],["po","orange"]].forEach(function(p){var e=$(p[0]);e.value=D.pay[p[1]]||"";
+  e.oninput=function(){D.pay[p[1]]=p[1]=="nom"?this.value.replace(/[<>&"]/g,""):this.value.replace(/[^0-9+ ]/g,"")}});
 $("wa").value=D.wa;render();
