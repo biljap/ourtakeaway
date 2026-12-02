@@ -1,5 +1,4 @@
 var WA=MENU.wa,M=MENU.cats,PAY=MENU.pay||{};
-alert(WA);
 var OPS={airtel:{n:"Airtel Money",c:"air",g:"a",f:"airtel"},mpesa:{n:"M-Pesa",c:"mp",g:"M",f:"mpesa"},orange:{n:"Orange Money",c:"or",g:"o",f:"orange"}};
 var pay="",op="";
 var cart={},cur=0,$=function(i){return document.getElementById(i)};
@@ -32,7 +31,7 @@ function upd(){var n=0,t=0,h="";
   if(pt)txt+="\nPaiement : "+pt;
   $("stot2").textContent=fmt(t);
   if(op&&!$("st2").hidden)info();
-  var s=$("send");s.href="whatsapp://send?phone="+WA+"?text="+encodeURIComponent(txt);s.className="send"+(n&&ok?"":" off");
+  var s=$("send");s.href="https://wa.me/"+WA+"?text="+encodeURIComponent(txt);s.className="send"+(n&&ok?"":" off");
   $("next").className="next"+(n?"":" off");
 }
 function num(k){return String(PAY[k]||"").replace(/[^0-9+ ]/g,"")}
