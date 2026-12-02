@@ -37,7 +37,7 @@ window.MENU={
      "p": 8,
      "tag": "",
      "e": "🍗",
-     "img": "assets/images/poulet-braise-frit.JPG"
+     "img": "assets/images/poulet-frit.JPG"
     },
     {
      "n": "Brochettes de poulet (5)",
