@@ -66,3 +66,4 @@ footer p{margin:14px 0 0;font-size:.8rem;color:var(--mute)}
 .pay.air{background:#e4002b;color:#fff}
 .pay.mp{background:#fff;color:#e4002b}.pay.mp i{font-style:normal;color:#3aa935}
 .pay.or{background:#ff7900;color:#fff}
+.inst{display:block;margin:16px auto 0;background:transparent;border:1px solid var(--gold);color:var(--gold);font:inherit;font-size:.8rem;font-weight:600;padding:9px 16px;border-radius:99px;cursor:pointer}.inst[hidden]{display:none}.inst-ios{margin:12px 0 0;font-size:.78rem;color:var(--gold)}
