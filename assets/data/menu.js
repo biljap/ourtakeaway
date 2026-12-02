@@ -13,7 +13,7 @@ window.MENU={
      "p": 9,
      "tag": "best",
      "e": "🍗",
-     "img": "assets/images/poulet-braise-demi.JPG"
+     "img": "assets/images/poulet-braise-entier.JPG"
     },
     {
      "n": "Poulet braisé (entier)",
@@ -21,7 +21,7 @@ window.MENU={
      "p": 17,
      "tag": "",
      "e": "🔥",
-     "img": "assets/images/poulet-braise-entier.WEBP"
+     "img": "assets/images/poulet-braise-demi.WEBP"
     },
     {
      "n": "Poulet à la moambe",
