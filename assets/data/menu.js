@@ -244,6 +244,14 @@ window.MENU={
      "p": 5,
      "tag": "hot",
      "e": "🍽️"
+    },
+    {
+     "n": "Poisson grillé avec salade",
+     "d": "Un plat à votre goût",
+     "p": 10,
+     "tag": "hot",
+     "e": "🍽️",
+     "img": "assets/images/poisson-gr.jpg"
     }
    ]
   }
