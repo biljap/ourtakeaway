@@ -142,7 +142,7 @@ window.MENU={
      "p": 13,
      "tag": "best",
      "e": "🍽️",
-     "img": "assets/images/double-boissons.JPG"
+     "img": "assets/images/ecolier.WEBP"
     },
     {
      "n": "Menu Duo (2 pers.)",
@@ -158,7 +158,7 @@ window.MENU={
      "p": 6,
      "tag": "",
      "e": "🎒",
-     "img": "assets/images/ecolier.WEBP"
+     "img": "assets/images/double-boissons.png"
     }
    ]
   },
