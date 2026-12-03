@@ -141,21 +141,24 @@ window.MENU={
      "d": "½ poulet braisé + bukari + pondu + une boisson.",
      "p": 13,
      "tag": "best",
-     "e": "🍽️"
+     "e": "🍽️",
+     "img": "assets/images/double-boissons.JPG"
     },
     {
      "n": "Menu Duo (2 pers.)",
      "d": "Poulet entier + 2 accompagnements + 2 boissons.",
      "p": 24,
      "tag": "",
-     "e": "👫"
+     "e": "👫",
+     "img": "assets/images/duo.WEBP"
     },
     {
      "n": "Menu Écolier",
      "d": "2 pièces de poulet frit + frites + jus.",
      "p": 6,
      "tag": "",
-     "e": "🎒"
+     "e": "🎒",
+     "img": "assets/images/ecolier.WEBP"
     }
    ]
   },
