@@ -172,63 +172,72 @@ window.MENU={
      "d": "La bière préférée des Congolais.",
      "p": 3,
      "tag": "",
-     "e": "🍺"
+     "e": "🍺",
+     "img": "assets/images/makemba.WEBP"
     },
     {
      "n": "Simba (60 cl)",
      "d": "",
      "p": 3,
      "tag": "",
-     "e": "🍺"
+     "e": "🍺",
+     "img": "assets/images/makemba.WEBP"
     },
     {
      "n": "Mützig (60 cl)",
      "d": "",
      "p": 3,
      "tag": "",
-     "e": "🍺"
+     "e": "🍺",
+     "img": "assets/images/makemba.WEBP"
     },
     {
      "n": "Soda (33 cl)",
      "d": "Coca-Cola, Fanta ou Sprite.",
      "p": 1.5,
      "tag": "",
-     "e": "🥤"
+     "e": "🥤",
+     "img": "assets/images/makemba.WEBP"
     },
     {
      "n": "Jus de gingembre",
      "d": "Tangawizi, relevé et rafraîchissant.",
      "p": 2,
      "tag": "best",
-     "e": "🍹"
+     "e": "🍹",
+     "img": "assets/images/makemba.WEBP"
     },
     {
      "n": "Jus de bissap",
      "d": "Fleurs d’hibiscus, légèrement sucré.",
      "p": 2,
      "tag": "",
-     "e": "🍹"
+     "e": "🍹",
+     "img": "assets/images/makemba.WEBP"
     },
     {
      "n": "Jus de maracuja",
      "d": "Fruit de la passion pressé.",
      "p": 2.5,
      "tag": "",
-     "e": "🧃"
+     "e": "🧃",
+     "img": "assets/images/makemba.WEBP"
     },
     {
      "n": "Eau minérale",
      "d": "",
      "p": 1,
      "tag": "",
-     "e": "💧"
+     "e": "💧",
+     "img": "assets/images/makemba.WEBP"
     },
     {
      "n": "Thé / Café",
      "d": "",
      "p": 1.5,
      "tag": "",
-     "e": "☕"
+     "e": "☕",
+     "img": "assets/images/makemba.WEBP"
     }
    ]
   },
@@ -265,7 +274,8 @@ window.MENU={
      "d": "Simple et prêt",
      "p": 5,
      "tag": "hot",
-     "e": "🍽️"
+     "e": "🍽️",
+     "img": "assets/images/makemba.WEBP"
     },
     {
      "n": "Poisson grillé avec salade",
