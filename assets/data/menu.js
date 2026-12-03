@@ -173,7 +173,7 @@ window.MENU={
      "p": 3,
      "tag": "",
      "e": "🍺",
-     "img": "assets/images/makemba.WEBP"
+     "img": "assets/images/primus.jpeg"
     },
     {
      "n": "Simba (60 cl)",
@@ -181,7 +181,7 @@ window.MENU={
      "p": 3,
      "tag": "",
      "e": "🍺",
-     "img": "assets/images/makemba.WEBP"
+     "img": "assets/images/simba.jpeg"
     },
     {
      "n": "Mützig (60 cl)",
@@ -189,7 +189,7 @@ window.MENU={
      "p": 3,
      "tag": "",
      "e": "🍺",
-     "img": "assets/images/makemba.WEBP"
+     "img": "assets/images/mutzig.jpeg"
     },
     {
      "n": "Soda (33 cl)",
@@ -197,7 +197,7 @@ window.MENU={
      "p": 1.5,
      "tag": "",
      "e": "🥤",
-     "img": "assets/images/makemba.WEBP"
+     "img": "assets/images/soda.jpeg"
     },
     {
      "n": "Jus de gingembre",
@@ -205,7 +205,7 @@ window.MENU={
      "p": 2,
      "tag": "best",
      "e": "🍹",
-     "img": "assets/images/makemba.WEBP"
+     "img": "assets/images/tangawizi.jpeg"
     },
     {
      "n": "Jus de bissap",
@@ -213,7 +213,7 @@ window.MENU={
      "p": 2,
      "tag": "",
      "e": "🍹",
-     "img": "assets/images/makemba.WEBP"
+     "img": "assets/images/bissap.jpeg"
     },
     {
      "n": "Jus de maracuja",
@@ -221,7 +221,7 @@ window.MENU={
      "p": 2.5,
      "tag": "",
      "e": "🧃",
-     "img": "assets/images/makemba.WEBP"
+     "img": "assets/images/maracudja.jpeg"
     },
     {
      "n": "Eau minérale",
@@ -229,7 +229,7 @@ window.MENU={
      "p": 1,
      "tag": "",
      "e": "💧",
-     "img": "assets/images/makemba.WEBP"
+     "img": "assets/images/eau.jpeg"
     },
     {
      "n": "Thé / Café",
@@ -237,7 +237,7 @@ window.MENU={
      "p": 1.5,
      "tag": "",
      "e": "☕",
-     "img": "assets/images/makemba.WEBP"
+     "img": "assets/images/cafe.jpeg"
     }
    ]
   },
@@ -270,12 +270,12 @@ window.MENU={
    "h": 40,
    "i": [
     {
-     "n": "Poisson grillé",
+     "n": "Makayabu",
      "d": "Simple et prêt",
      "p": 5,
      "tag": "hot",
      "e": "🍽️",
-     "img": "assets/images/makemba.WEBP"
+     "img": "assets/images/makayabu.jpeg"
     },
     {
      "n": "Poisson grillé avec salade",
