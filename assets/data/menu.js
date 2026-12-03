@@ -127,7 +127,7 @@ window.MENU={
      "p": 3,
      "tag": "",
      "e": "🥗",
-     "img": "assets/images/salade-fraîche.WEBP"
+     "img": "assets/images/saladefr.WEBP"
     }
    ]
   },
