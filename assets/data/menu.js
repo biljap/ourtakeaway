@@ -68,56 +68,66 @@ window.MENU={
      "d": "Pâte de maïs, ferme et savoureuse.",
      "p": 2,
      "tag": "",
-     "e": "🍚"
+     "e": "🍚",
+     "img": "assets/images/fufu.JPG"
     },
     {
      "n": "Chikwangue",
      "d": "Bâton de manioc fermenté.",
      "p": 2,
      "tag": "",
-     "e": "🥖"
+     "e": "🥖",
+     "img": "assets/images/kwanga.WEBP"
     },
     {
      "n": "Riz blanc",
      "d": "Nature, bien aéré.",
      "p": 2,
      "tag": "",
-     "e": "🍚"
+     "e": "🍚",
+     "img": "assets/images/riz.JPG"
     },
     {
      "n": "Pondu",
      "d": "Feuilles de manioc pilées, huile de palme.",
      "p": 3,
      "tag": "best",
-     "e": "🥬"
+     "e": "🥬",
+     "img": "assets/images/pondu.JPG"
+    
     },
     {
      "n": "Matembele",
      "d": "Feuilles de patate douce sautées.",
      "p": 3,
      "tag": "",
-     "e": "🥬"
+     "e": "🥬",
+     "img": "assets/images/matembela.JPG"
     },
     {
      "n": "Makemba",
      "d": "Bananes plantains frites.",
      "p": 3,
      "tag": "",
-     "e": "🍌"
+     "e": "🍌",
+     "img": "assets/images/makemba.WEBP"
     },
     {
      "n": "Frites",
      "d": "Croustillantes, salées à point.",
      "p": 3,
      "tag": "",
-     "e": "🍟"
+     "e": "🍟",
+     "img": "assets/images/frite.JPG"
+    
     },
     {
      "n": "Salade fraîche",
      "d": "Tomate, concombre, oignon rouge.",
      "p": 3,
      "tag": "",
-     "e": "🥗"
+     "e": "🥗",
+     "img": "assets/images/salade-fraîche.WEBP"
     }
    ]
   },
