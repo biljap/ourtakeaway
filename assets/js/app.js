@@ -40,12 +40,13 @@ function info(){var o=OPS[op],nm=String(PAY.nom||"").replace(/[<>&"]/g,"");
   $("opsteps").innerHTML='<ol><li>Ouvrez '+o.n+' sur votre téléphone.</li><li>Envoyez <b>'+$("stot").textContent+'</b> (ou l’équivalent en FC) au numéro <b>'+num(op)+'</b>'+(nm?' ('+nm+')':'')+' <button class="cp" id="cp" type="button">Copier le numéro</button></li><li>Confirmez avec votre code secret, sur l’écran de '+o.n+'.</li><li>Recopiez ci-dessous la référence reçue par SMS.</li></ol>';
   $("refbox").hidden=false}
 function pays(){var h="";
-  for(var k in OPS)h+='<button class="pay '+OPS[k].c+(op==k?" sel":"")+'" data-op="'+k+'" type="button" aria-label="'+OPS[k].n+'">'+OPS[k].g+'<img src="assets/images/pay/'+OPS[k].f+'.png" data-f="'+OPS[k].f+'" data-i="0" alt="" onerror="nx(this)"></button>';
-  $("ops").innerHTML=h}
+  for(var k in OPS)h+='<button class="pay '+OPS[k].c+(op==k?" sel":"")+'" data-op="'+k+'" data-lg="'+OPS[k].f+'" type="button" aria-label="'+OPS[k].n+'">'+OPS[k].g+'</button>';
+  $("ops").innerHTML=h;$("ops1").innerHTML=h.replace(' sel"','"');paint()}
 function mark(){Array.prototype.forEach.call(document.querySelectorAll(".pc"),function(b){b.className="pc"+(pay=="cash"?" sel":"")})}
-function stepTo(k){$("st1").hidden=k!=1;$("st2").hidden=k!=2;if(k==2){pays();if(op)info()}upd()}
+function stepTo(k){$("st1").hidden=k!=1;$("st2").hidden=k!=2;pays();if(k==2&&op)info();upd()}
 $("next").onclick=function(){stepTo(2)};
 $("back").onclick=function(){stepTo(1)};
+$("st1").addEventListener("click",function(e){var o=e.target.closest("[data-op]");if(!o)return;stepTo(2);op=o.dataset.op;pay="mm";mark();$("mmbox").hidden=false;pays();info();upd()});
 $("st2").addEventListener("click",function(e){
   var p=e.target.closest("[data-p]");if(p){pay="cash";op="";mark();$("mmbox").hidden=true;pays();upd();return}
   var o=e.target.closest("[data-op]");if(o){op=o.dataset.op;pay="mm";mark();$("mmbox").hidden=false;pays();info();upd();return}
@@ -59,4 +60,14 @@ $("open").onclick=function(){stepTo(1);$("shade").className="shade on"};
 $("close").onclick=function(){$("shade").className="shade"};
 $("shade").onclick=function(e){if(e.target==this)this.className="shade"};
 ["mode","where","name","note"].forEach(function(i){$(i).addEventListener("input",upd)});
-show(0);upd();
+/* Logos mobile money : cherche le fichier quelle que soit la casse (AIRTEL.PNG, Mpesa.JPG...) */
+var LG={};try{LG=JSON.parse(sessionStorage.getItem("bc_lg")||"{}")}catch(e){}
+var NOMS={airtel:["airtel","Airtel","AIRTEL","airtel-money","Airtel-Money"],mpesa:["mpesa","Mpesa","MPESA","m-pesa","M-Pesa","M-PESA"],orange:["orange","Orange","ORANGE","orange-money","Orange-Money"]};
+function cand(f){var r=[],E=["png","PNG","jpg","JPG","jpeg","JPEG","webp","svg"];
+  if(PAY.logos&&PAY.logos[f])r.push(PAY.logos[f]);
+  NOMS[f].forEach(function(n){E.forEach(function(e){r.push("assets/images/pay/"+n+"."+e)})});return r}
+function find(f,done){var c=cand(f),i=0;(function t(){if(i>=c.length){done("");return}var im=new Image();im.onload=function(){done(c[i])};im.onerror=function(){i++;t()};im.src=c[i]})()}
+function paint(){Array.prototype.forEach.call(document.querySelectorAll("[data-lg]"),function(e){var u=LG[e.dataset.lg];if(u&&!e.querySelector("img")){var im=document.createElement("img");im.alt="";im.src=u;e.appendChild(im)}})}
+function logos(){["airtel","mpesa","orange"].forEach(function(f){if(LG[f]){paint();return}
+  find(f,function(u){if(u){LG[f]=u;try{sessionStorage.setItem("bc_lg",JSON.stringify(LG))}catch(e){}}paint()})})}
+show(0);upd();logos();
