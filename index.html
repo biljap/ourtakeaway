@@ -12,7 +12,6 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
 <meta name="apple-mobile-web-app-title" content="Big Chicken">
 <link rel="manifest" href="manifest.json">
-<script>function nx(i){var E=["png","jpg","jpeg","webp","svg"],n=+i.dataset.i+1;if(n>=E.length){i.remove();return}i.dataset.i=n;i.src="assets/images/pay/"+i.dataset.f+"."+E[n]}</script>
 <link rel="apple-touch-icon" href="assets/images/icons/apple-touch-icon.png">
 <link rel="icon" href="assets/images/icons/icon-192.png">
 </head>
@@ -29,9 +28,9 @@
 <main id="list"></main>
 <footer>
 <div class="pays">
-<span class="pay air" role="img" aria-label="Airtel Money">a<img src="assets/images/pay/airtel.PNG" data-f="airtel" data-i="0" alt="" onerror="nx(this)"></span>
-<span class="pay mp" role="img" aria-label="M-Pesa">M<img src="assets/images/pay/mpesa.PNG" data-f="mpesa" data-i="0" alt="" onerror="nx(this)"></span>
-<span class="pay or" role="img" aria-label="Orange Money">o<img src="assets/images/pay/orange.PNG" data-f="orange" data-i="0" alt="" onerror="nx(this)"></span>
+<span class="pay air" role="img" aria-label="Airtel Money" data-lg="airtel">a</span>
+<span class="pay mp" role="img" aria-label="M-Pesa" data-lg="mpesa">M</span>
+<span class="pay or" role="img" aria-label="Orange Money" data-lg="orange">o</span>
 </div>
 <p>Prix en dollars US · Paiement cash</p>
 </footer>
@@ -51,6 +50,8 @@
 <textarea id="note" rows="2" placeholder="Ex. : sans piment, bien cuit…"></textarea>
 <div class="total"><span>Total</span><span id="stot"></span></div>
 <p class="small">Montant indicatif, confirmé par le restaurant sur WhatsApp.</p>
+<p class="small">Payez à la caisse ou par mobile money :</p>
+<div class="pays pick" id="ops1"></div>
 <button class="next" id="next">Continuer vers le paiement</button>
 </div>
 <div id="st2" hidden>
